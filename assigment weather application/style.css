@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  transition: background 0.5s ease-in-out;
+  background: url('https://wallpapersok.com/images/high/funeral-blue-sky-stairway-njdv8rs2hllzyuzh.jpg') no-repeat center center/cover;
+}
+
+.weather-app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 15px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  width: 200px;
+  font-size: 16px;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #333;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.weather-info h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.weather-info p {
+  font-size: 20px;
+  margin: 5px 0;
+}
+
+/* Weather backgrounds */
+body.clear {
+  background: url('https://wallpapersok.com/images/high/funeral-blue-sky-stairway-njdv8rs2hllzyuzh.jpg') no-repeat center center/cover;
+}
+
+body.clouds {
+  background: url('https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+}
+
+body.rain {
+  background: url('https://images.unsplash.com/photo-1503424886309-8b1d0aef94bc?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+}
+
+body.snow {
+  background: url('https://images.unsplash.com/photo-1600700363601-f460d2f7a6da?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+}
+
+body.mist {
+  background: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+}
